@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ajay Jayan | Performance Marketing & Digital Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#0b1730;--mute:#52607a;--line:#dbe3f2;--blue:#0d6efd;--panel:#eef4ff;--onblue:#ffffff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1226;--ink:#eef3ff;--mute:#9fb0d0;--line:#22305a;--blue:#4d94ff;--panel:#111c3b;--onblue:#071022}}
+:root[data-theme="dark"]{--bg:#0a1226;--ink:#eef3ff;--mute:#9fb0d0;--line:#22305a;--blue:#4d94ff;--panel:#111c3b;--onblue:#071022}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--blue)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:600}
+nav ul a:hover{color:var(--blue)}
+.hero{padding:56px 0 72px}
+h1{font-size:clamp(2.5rem,8.5vw,6rem);line-height:.98;letter-spacing:-.04em;font-weight:800;margin:0 0 28px;max-width:12ch}
+.hero p.lead{font-size:1.2rem;color:var(--mute);max-width:56ch;margin:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px}
+.duo div{background:var(--panel);border-radius:18px;padding:28px}
+.duo h2{margin:0 0 10px;font-size:1rem;color:var(--blue);font-weight:600}
+.duo p{margin:0;font-size:1.35rem;line-height:1.3;font-weight:600;letter-spacing:-.01em}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2.title{font-size:clamp(1.8rem,4.5vw,2.8rem);letter-spacing:-.03em;margin:0 0 36px;line-height:1.1}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc:first-of-type{border-top:1px solid var(--line)}
+.svc h3{margin:0;font-size:1.4rem;letter-spacing:-.02em}
+.svc p{margin:0;color:var(--mute)}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.card.big{grid-column:1/-1;background:var(--blue);color:var(--onblue);border-color:var(--blue)}
+.tag{font-size:.9rem;font-weight:600;color:var(--blue)}
+.card.big .tag{color:var(--onblue);opacity:.85}
+.card h3{margin:0;font-size:1.5rem;letter-spacing:-.02em;line-height:1.2}
+.when{font-size:.95rem;color:var(--mute);margin:0}
+.card.big .when{color:var(--onblue);opacity:.85}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card li{margin:5px 0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat b{display:block;font-size:clamp(2.4rem,6vw,4rem);line-height:1;letter-spacing:-.04em;color:var(--blue)}
+.stat span{color:var(--mute)}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.edu h3{margin:0 0 12px;font-size:1.3rem}
+.edu ul{margin:0;padding:0;list-style:none}
+.edu li{padding:10px 0;border-bottom:1px solid var(--line)}
+.edu small{display:block;color:var(--mute)}
+.contact{text-align:left}
+.contact p.big{font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.2;letter-spacing:-.02em;max-width:22ch;margin:0 0 28px;font-weight:600}
+.btn{display:inline-block;background:var(--blue);color:var(--onblue);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;margin:0 10px 10px 0}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+footer{padding:28px 0 40px;color:var(--mute);font-size:.95rem;border-top:1px solid var(--line)}
+@media (max-width:760px){
+.duo,.edu,.work{grid-template-columns:1fr}
+.svc{grid-template-columns:1fr}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav ul{gap:16px}
+section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden;padding:64px 32px 56px;border-radius:32px;background:linear-gradient(135deg,var(--panel),var(--bg) 70%);border:1px solid var(--line)}
+.hero>*{position:relative;z-index:1}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0!important;animation:float 14s ease-in-out infinite}
+.b1{width:340px;height:340px;background:#0d6efd;top:-90px;right:-60px}
+.b2{width:280px;height:280px;background:#ff7a59;bottom:-100px;left:30%;animation-delay:-6s;opacity:.35}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,30px) scale(1.15)}}
+h1,.hero .lead,.duo{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead{animation-delay:.15s}.duo{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.marquee{overflow:hidden;margin:28px 0 0;background:var(--blue);color:var(--onblue);border-radius:999px;padding:14px 0;white-space:nowrap}
+.marquee div{display:inline-block;padding-left:100%;animation:scroll 28s linear infinite;font-weight:700;font-size:1.05rem}
+.marquee:hover div{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-100%)}}
+#services{margin-top:48px;background:var(--panel);border:1px solid var(--line);border-radius:32px;padding:56px 32px}
+.svc{border-radius:14px;transition:transform .25s,background .25s,padding .25s}
+.svc:hover{background:var(--bg);transform:translateX(10px);padding-left:18px}
+.card{transition:transform .25s ease-out,box-shadow .25s,border-color .25s;will-change:transform}
+.card:hover{box-shadow:0 18px 40px rgba(13,110,253,.22);border-color:var(--blue)}
+.card.big{background:linear-gradient(120deg,#0d6efd,#6a3df0,#0d6efd);background-size:240% 100%;animation:shift 10s ease-in-out infinite;color:#fff}
+.card.big .tag,.card.big .when{color:#fff}
+@keyframes shift{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+#numbers{margin-top:48px;border:0;border-radius:32px;padding:56px 32px;background:linear-gradient(135deg,#0b1730,#14327a);color:#fff}
+#numbers .stat b{color:#7db4ff}
+#numbers .stat span{color:#c9d8f5}
+#about{border-top:0}
+.edu li{transition:transform .2s,color .2s}
+.edu li:hover{transform:translateX(8px);color:var(--blue)}
+#contact{margin:48px 0;border:0;border-radius:32px;padding:64px 32px;background:linear-gradient(135deg,#ff7a59,#ff4f8b 55%,#6a3df0);color:#fff}
+#contact .btn{background:#fff;color:#0b1730}
+#contact .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-3px) scale(1.04)}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:760px){.hero,#services,#numbers,#contact{padding-left:20px;padding-right:20px;border-radius:24px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+<a class="logo" href="#home">Ajay<span>.</span>Jayan</a>
+<ul>
+<li><a href="#work">Work</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<header class="hero" id="home"><div class="blob b1"></div><div class="blob b2"></div>
+<h1>Ad spend that ties back to sales.</h1>
+<p class="lead">I’m Ajay Jayan, a performance marketing and digital strategy manager in Kollam, Kerala. I run Meta Ads, Google Ads, SEO and tracking for brands across the GCC, UAE and UK.</p>
+<div class="duo">
+<div><h2>My approach</h2><p>Set your brand apart with campaigns you can measure end to end.</p></div>
+<div><h2>My goal</h2><p>Join a team where marketing strategy and performance results work together.</p></div>
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>Meta Ads ✦ Google Ads ✦ SEO ✦ GA4 ✦ Tag Manager ✦ Meta CAPI ✦ Attribution ✦ HubSpot ✦ Power BI ✦ Email Funnels ✦ Team Leadership ✦ Meta Ads ✦ Google Ads ✦ SEO ✦ GA4 ✦</div></div>
+<section id="services">
+<h2 class="title">What I do</h2>
+<div class="svc"><h3>Paid media</h3><p>Meta Ads and Google Ads across Search, Display, YouTube and Performance Max. Remarketing, budget optimisation and A/B testing.</p></div>
+<div class="svc"><h3>SEO</h3><p>Technical, on-page and international SEO. Keyword research and content strategy with SEMrush, Ahrefs and Search Console.</p></div>
+<div class="svc"><h3>Analytics and tracking</h3><p>GA4, Google Tag Manager, attribution modelling and Meta Conversions API setups. Reporting in Power BI.</p></div>
+<div class="svc"><h3>CRM and email</h3><p>HubSpot, lead nurturing, email sequences and funnel optimisation.</p></div>
+<div class="svc"><h3>Leadership and training</h3><p>Leading a team of 10, managing clients, and mentoring through live campaign projects.</p></div>
+</section>
+
+<section id="work">
+<h2 class="title">Work</h2>
+<div class="work">
+<article class="card big">
+<span class="tag">Marketing Manager</span>
+<h3>Honeycomb Solutions (Bahrain) and Design Cult (Kollam)</h3>
+<p class="when">June 2025 to present</p>
+<ul>
+<li>Run full-funnel campaigns on Meta Ads, Google Ads and SEO for 10+ clients in GCC and UAE markets.</li>
+<li>Lead a team of 10 across design, content and ads, improving delivery timelines by 25%.</li>
+<li>Built GA4, GTM and Meta CAPI setups so ad spend links to leads and sales, not just clicks.</li>
+<li>Report monthly on CPL, ROAS and conversion rate, with forecasts.</li>
+</ul>
+</article>
+<article class="card">
+<span class="tag">Marketing and Client Relations</span>
+<h3>Amphin Inc., London</h3>
+<p class="when">January 2024 to June 2025</p>
+<ul>
+<li>Delivered client conferences, workshops and brand events that fed the B2B pipeline.</li>
+<li>Improved retention through structured account management.</li>
+<li>Wrote competitor and market research reports that guided expansion decisions.</li>
+</ul>
+</article>
+<article class="card">
+<span class="tag">Training</span>
+<h3>Digital Marketing Trainer, IPCS Global</h3>
+<p class="when">May to August 2026, Kollam</p>
+<ul>
+<li>Taught Meta Ads, Google Ads, SEO, analytics and CRM through live campaign projects.</li>
+</ul>
+</article>
+<article class="card">
+<span class="tag">Social and email</span>
+<h3>Marketing Assistant, Wahaca Ltd, London</h3>
+<p class="when">September to December 2022</p>
+<ul>
+<li>Ran social campaigns and email newsletters that raised engagement and re-engagement.</li>
+<li>Tracked competitors and trends to support campaign planning.</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="numbers">
+<div class="stats">
+<div class="stat"><b data-n="10" data-s="+">10+</b><span>clients across GCC, UAE and UK</span></div>
+<div class="stat"><b data-n="10" data-s="">10</b><span>team members led</span></div>
+<div class="stat"><b data-n="25" data-s="%">25%</b><span>faster project delivery</span></div>
+<div class="stat"><b data-n="2" data-s="">2</b><span>MBAs, one completed and one in progress</span></div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">Education and certifications</h2>
+<div class="edu">
+<div>
+<h3>Education</h3>
+<ul>
+<li>MBA, International Marketing<small>Coventry University, London, 2023</small></li>
+<li>MBA, Digital Marketing<small>Manipal University Jaipur (Online Manipal), in progress</small></li>
+<li>BA, English Language and Literature<small>Kerala University, 2022</small></li>
+</ul>
+</div>
+<div>
+<h3>Certifications</h3>
+<ul>
+<li>CMI Level 7 Certificate<small>Chartered Management Institute</small></li>
+<li>Google Ads Certification<small>October 2025</small></li>
+<li>HubSpot Digital Marketing<small>October 2025</small></li>
+<li>SEMrush: SEO Essentials, On-Page SEO, Keyword Research, International SEO<small>October 2025</small></li>
+<li>Advanced Certification in Digital Marketing<small>IPCS Global</small></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="title">Contact</h2>
+<p class="big">Let’s talk about your next campaign or role.</p>
+<a class="btn" href="mailto:ajayjayan0000@gmail.com">Email me</a>
+<a class="btn alt" href="https://linkedin.com/in/ajayjayan">LinkedIn</a>
+<a class="btn alt" href="tel:+917561013626">+91 75610 13626</a>
+</section>
+
+<footer>© 2026 Ajay Jayan. Kollam, Kerala, India.</footer>
+</div>
+<script>
+(function(){
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js');
+var els=document.querySelectorAll('.svc,.card,.stat,.edu>div,.title,.contact .big');
+els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i%4)*80+'ms'});
+function count(b){var n=+b.dataset.n,s=b.dataset.s,t=0,d=1200,st=performance.now();
+function f(now){t=Math.min((now-st)/d,1);b.textContent=Math.round(n*(1-Math.pow(1-t,3)))+s;if(t<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');var b=x.target.querySelector&&x.target.querySelector('b[data-n]');if(b)count(b);io.unobserve(x.target)}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)});
+document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+x*6+'deg) rotateX('+(-y*6)+'deg) translateY(-4px)'});
+c.addEventListener('pointerleave',function(){c.style.transform=''})});
+})();
+</script>
+</body>
+</html>
